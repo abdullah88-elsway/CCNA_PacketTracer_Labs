@@ -21,7 +21,7 @@ Laptop0 ---------- Router0 (R0) ---------- Router1 (R1) ---------- Laptop1
 
 Links before the router interfaces are enabled:
 
-![Topology with links down](assets/topology.png)
+![Topology with links down](assets/topology%20static.png)
 
 Links after configuration:
 
