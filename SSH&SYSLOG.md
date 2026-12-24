@@ -98,6 +98,4 @@ The topology has no syslog server yet, so this lab covers the router configurati
 - The RSA key in this lab is 512 bits, so the router enabled **SSH 1.5**. SSH version 2 needs at least 768 bits. Use 2048 (or at least 1024), then run `ip ssh version 2`.
 - Use `line vty 0 4` to secure all five default VTY lines.
 
-## Files
-
-- `assets/`: screenshots used in this README
+#Think you
